@@ -65,6 +65,22 @@ flowchart TD
 | E | Sent Date |
 | F | PDF Link |
 
+## 🖼️ Project Visuals
+
+### 1. Project Overview
+![Project Overview](screenshots/01-project-overview.png)
+
+### 2. Automation Workflow
+![Automation Workflow](screenshots/02-automation-workflow.png)
+
+### 3. Practical Implementation
+![Practical Implementation](screenshots/03-implementation.png)
+
+### 4. Key Outcomes and Learnings
+![Key Outcomes](screenshots/04-key-outcomes.png)
+
+> These are illustrative project visuals. No actual intern records or confidential company data are displayed.
+
 ## 📈 Business Benefits
 
 - Reduced repetitive manual tasks.
