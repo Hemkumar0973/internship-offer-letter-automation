@@ -89,6 +89,53 @@ flowchart TD
 - Reusable automation workflow.
 - No additional paid automation software required.
 
+## 🚀 Installation and Setup
+
+### Prerequisites
+
+- Google Account
+- Google Sheets
+- Google Docs
+- Google Apps Script
+- Google Drive and Gmail access
+
+### Setup Instructions
+
+1. Create a Google Sheet with the required columns.
+2. Import the sample-intern-data.csv file.
+3. Create a Google Docs offer letter template.
+4. Add the {{Name}} and {{Domain}} placeholders.
+5. Open Extensions > Apps Script in Google Sheets.
+6. Copy the contents of Code.gs into the script editor.
+7. Update the template ID and company configuration.
+8. Save the script and run the onOpen function.
+9. Authorize the required Google Workspace permissions.
+10. Refresh the Google Sheet.
+
+### Running the Automation
+
+1. Open the Offer Letter Automation menu.
+2. Select Send Test Email.
+3. Verify the generated PDF and email formatting.
+4. Replace sample data with authorized recipient data.
+5. Check for duplicate email addresses.
+6. Select Send All Offer Letters.
+7. Monitor the status, timestamp, and PDF links.
+
+### Safety Notes
+
+- Always test before bulk email distribution.
+- Never send emails to demonstration addresses.
+- Verify Sending and Review statuses before retrying.
+- Google Apps Script execution limits and email quotas apply.
+- Keep generated PDFs private.
+
+### Testing Status
+
+The original workflow was tested in a real business environment.
+
+This sanitized public version includes additional safeguards and requires independent testing before production use.
+
 ## 🔒 Data Privacy
 
 This public repository is intended for educational and portfolio purposes.
